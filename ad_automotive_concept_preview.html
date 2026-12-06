@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A.D Automotive | Sacramento Auto Repair — Concept Preview</title>
+<meta name="description" content="Unofficial website concept for A.D Automotive in Sacramento, California.">
+<style>
+:root{--ink:#101923;--muted:#617080;--paper:#f4f6f8;--blue:#155eef;--lime:#c7f36b;--line:#e3e8ef}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+.notice{background:#fff3cd;color:#634b00;text-align:center;padding:9px 16px;font-size:12px;font-weight:700;letter-spacing:.02em}
+header{background:#fff;border-bottom:1px solid var(--line)}.nav{max-width:1120px;margin:auto;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:-.04em;font-size:20px}.mark{width:42px;height:42px;border-radius:12px;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-weight:900}
+.nav a{color:var(--ink);text-decoration:none;font-weight:750}.call{background:var(--blue);color:#fff!important;padding:11px 16px;border-radius:10px}
+main{max-width:1120px;margin:auto;padding:46px 24px 70px}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.eyebrow{color:var(--blue);font-weight:850;text-transform:uppercase;letter-spacing:.13em;font-size:12px}
+h1{font-size:clamp(42px,6vw,70px);line-height:.99;letter-spacing:-.065em;margin:14px 0 18px;max-width:680px}
+.lead{font-size:19px;color:var(--muted);max-width:570px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}.btn{display:inline-block;text-decoration:none;font-weight:800;padding:14px 18px;border-radius:11px}.primary{background:var(--blue);color:#fff}.secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.visual{min-height:330px;border-radius:24px;background:linear-gradient(145deg,#172635,#263d52);padding:26px;position:relative;overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:space-between}
+.visual:before{content:"";position:absolute;width:300px;height:300px;border:42px solid rgba(199,243,107,.18);border-radius:50%;right:-80px;top:-70px}
+.visual:after{content:"";position:absolute;width:180px;height:180px;background:var(--lime);border-radius:50%;right:45px;bottom:-95px;opacity:.9}
+.visual>*{position:relative;z-index:1}.visual small{color:#d3e1ed;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.visual strong{font-size:34px;line-height:1.05;letter-spacing:-.04em;max-width:300px}.visual span{color:#d3e1ed}
+.pill{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:8px 12px;border-radius:999px;font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:38px 0}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}.card b{display:block;font-size:17px;margin-bottom:6px}.card p{margin:0;color:var(--muted);font-size:14px}
+.section{background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.section h2{font-size:32px;line-height:1.05;letter-spacing:-.04em;margin:0 0 12px}.section p{color:var(--muted);margin:0}
+.contact{background:var(--ink);color:#fff;border-radius:18px;padding:22px}.contact p{color:#d3e1ed}.contact a{color:var(--lime);font-weight:800;text-decoration:none}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:24px}
+@media(max-width:760px){.hero,.section{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.nav{padding:14px 18px}main{padding:30px 18px 50px}.nav .links{display:none}.visual{min-height:260px}}
+</style>
+</head>
+<body>
+<div class="notice">UNOFFICIAL CONCEPT PREVIEW • NOT THE BUSINESS'S LIVE WEBSITE</div>
+<header><div class="nav">
+  <div class="brand"><div class="mark">AD</div><span>A.D AUTOMOTIVE</span></div>
+  <div class="links"><a href="#about">About</a> &nbsp;&nbsp; <a href="#contact">Contact</a></div>
+  <a class="call" href="tel:+19162819520">Call (916) 281-9520</a>
+</div></header>
+<main>
+<section class="hero">
+  <div>
+    <div class="eyebrow">Sacramento, California</div>
+    <h1>Auto care starts with a conversation.</h1>
+    <p class="lead">Looking for an auto repair shop in Sacramento? Get in touch with A.D Automotive to discuss your vehicle and ask about service availability.</p>
+    <div class="actions">
+      <a class="btn primary" href="tel:+19162819520">Call the shop</a>
+      <a class="btn secondary" href="#contact">Find the location</a>
+    </div>
+    <span class="pill">Local Sacramento business</span>
+  </div>
+  <div class="visual">
+    <small>Auto repair • Sacramento</small>
+    <strong>Clear information. Easy contact.</strong>
+    <span>A simple, mobile-friendly starting point for customers.</span>
+  </div>
+</section>
+<section class="cards" aria-label="Website highlights">
+  <div class="card"><b>Easy to reach</b><p>A prominent tap-to-call number makes it simple for mobile visitors to contact the shop.</p></div>
+  <div class="card"><b>Local information</b><p>Business location and service category are easy to find.</p></div>
+  <div class="card"><b>Mobile-first layout</b><p>A clean layout designed to work on phones, tablets, and desktop screens.</p></div>
+</section>
+<section class="section" id="about">
+  <div><h2>A local auto repair option in Sacramento.</h2><p>This concept keeps the message straightforward and gives visitors a clear next step: call the shop directly. Business-specific services, hours, photos, and any additional claims should be added only after the owner confirms them.</p></div>
+  <div class="contact" id="contact">
+    <div class="eyebrow" style="color:#c7f36b">Contact</div>
+    <h2 style="margin-top:10px">A.D Automotive</h2>
+    <p>5960 S Land Park Dr #1167<br> Sacramento, CA 95831</p>
+    <p><a href="tel:+19162819520">(916) 281-9520</a></p>
+    <a class="btn primary" href="tel:+19162819520" style="background:#c7f36b;color:#101923">Call A.D Automotive</a>
+  </div>
+</section>
+</main>
+<footer>Concept prepared for discussion only. This page is not affiliated with or authorized by A.D Automotive. Details should be verified by the business before publication.</footer>
+</body>
+</html>
